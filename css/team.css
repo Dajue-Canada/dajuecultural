@@ -1,0 +1,558 @@
+.top_banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 495px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #fff;
+    margin-top: -110px;
+}
+
+.top_banner.mobile {
+    display: none;
+}
+
+.top_banner .en {
+    font-size: 52px;
+    font-weight: 700;
+    letter-spacing: 10px;
+}
+
+.top_banner .cn {
+    font-size: 22px;
+    word-spacing: 20px;
+    margin-top: 16px;
+}
+
+.team {
+    background-color: #f2edea;
+    padding: 155px 0 112px;
+}
+
+.team .part-title {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 40px;
+}
+
+.team .part-title img {
+    height: 36px;
+}
+
+.team .part1 .bg {
+    width: 100%;
+    aspect-ratio: 113/70;
+    background-image: url(../images/team/team_bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+}
+
+.team .part1 ul {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+    height: 22.2%;
+    padding: 0 5.5%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.team .part1 ul li {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.team .part1 ul li:hover {
+    transform: scale(1.1);
+}
+
+.team .part1 ul li .icon {
+    width: 100px;
+    aspect-ratio: 1;
+}
+
+.team .part1 ul li p {
+    font-size: 18px;
+    text-align: center;
+    color: #ab7e5b;
+    margin-top: 18px;
+}
+
+.team .desc {
+    font-size: 22px;
+    line-height: 33px;
+    color: #3e3e3e;
+    text-align: center;
+    margin-top: 48px;
+}
+
+.team .part2,
+.team .part3 {
+    margin-top: 95px;
+}
+
+.team .part2 ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.team .part2 ul li {
+    display: flex;
+    width: 25%;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.team .part2 ul li:hover {
+    z-index: 2;
+    transform: scale(1.03);
+}
+
+.team .part2 ul li:nth-child(n+5) {
+    margin-top: 5px;
+}
+
+.team .part2 ul li:nth-child(n+5):not(:nth-child(n+9)) {
+    flex-direction: row-reverse;
+}
+
+.team .part2 ul li img {
+    flex: 107;
+    aspect-ratio: 107/99;
+}
+
+.team .part2 ul li .info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 91;
+    background-color: #c7161e;
+    color: #fff;
+    text-align: center;
+    position: relative;
+}
+
+.team .part2 ul li:nth-child(even) .info {
+    background-color: #937f63;
+}
+
+.team .part2 ul li .info::before {
+    content: '';
+    width: 0;
+    height: 0;
+    border-width: 6px;
+    border-style: solid;
+    border-color: transparent #c7161e transparent transparent;
+    transform: translateY(-50%);
+    position: absolute;
+    top: 50%;
+    left: -12px;
+}
+
+.team .part2 ul li:nth-child(even) .info::before {
+    border-color: transparent #937f63 transparent transparent;
+}
+
+.team .part2 ul li:nth-child(n+5):not(:nth-child(n+9)) .info::before {
+    border-color: transparent transparent transparent #c7161e;
+    right: -12px;
+    left: auto;
+}
+
+.team .part2 ul li:nth-child(n+5):not(:nth-child(n+9)):nth-child(even) .info::before {
+    border-color: transparent transparent transparent #937f63;
+}
+
+.team .part2 ul li .info .cn {
+    font-size: 15px;
+    line-height: 20px;
+}
+
+.team .part2 ul li .info .en {
+    font-size: 9px;
+    line-height: 14px;
+}
+
+.team .recruit {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 -18px;
+}
+
+.team .recruit li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: calc(50% - 36px);
+    aspect-ratio: 772/673;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #fff;
+    margin: 0 18px;
+    /* padding-top: 110px; */
+    transition: all 0.3s;
+}
+
+.team .recruit li:hover {
+    transform: scale(1.05);
+}
+
+.team .recruit li img {
+    width: 185px;
+    aspect-ratio: 1;
+}
+
+.team .recruit li .tit {
+    font-size: 30px;
+    margin-top: 45px;
+}
+
+.team .recruit li .contact-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 172px;
+    aspect-ratio: 43/16;
+    margin-top: 98px;
+    border: 1px solid #fff;
+}
+
+.team .recruit li .contact-btn p {
+    margin-bottom: 14px;
+}
+
+.team .recruit li .contact-btn i {
+    display: block;
+    line-height: 5px;
+    font-size: 40px;
+}
+
+@media screen and (min-width:320px) {
+    .top_banner.pc {
+        display: none;
+    }
+
+    .top_banner.mobile {
+        display: block;
+    }
+
+    .top_banner {
+        height: 361px;
+        margin-top: -50px;
+    }
+
+    .team {
+        padding: 60px 0;
+    }
+
+    .team .part-title img {
+        height: 24px;
+    }
+
+    .team .part1 ul {
+        height: 38%;
+        padding: 0;
+    }
+
+    .team .part1 ul li .icon {
+        width: 30px;
+    }
+
+    .team .part1 ul li p {
+        min-height: 51px;
+        font-size: 12px;
+        margin-top: 0;
+    }
+
+    .team .desc {
+        font-size: 18px;
+    }
+
+    .team .part2,
+    .team .part3 {
+        margin-top: 50px;
+    }
+
+    .team .part2 ul {
+        margin: 0 -5px;
+    }
+
+    .team .part2 ul li {
+        flex-direction: column;
+        width: calc(50% - 10px);
+        margin: 0 5px;
+    }
+
+    .team .part2 ul li:nth-child(n+3) {
+        margin-top: 10px;
+    }
+
+    .team .part2 ul li:nth-child(n+5):not(:nth-child(n+9)) {
+        flex-direction: column;
+    }
+
+    .team .part2 ul li .info::before {
+        display: none;
+    }
+
+    .team .part2 ul li img {
+        flex: none;
+        width: 100%;
+    }
+
+    .team .part2 ul li .info {
+        flex: none;
+        width: 100%;
+        padding: 10px;
+    }
+
+    .team .part2 ul li .info .cn {
+        font-size: 16px;
+        line-height: normal;
+    }
+
+    .team .part2 ul li .info .en {
+        font-size: 12px;
+        line-height: normal;
+    }
+
+    .team .recruit {
+        margin: 0 -5px;
+    }
+
+    .team .recruit li {
+        width: calc(50% - 10px);
+        margin: 0 5px;
+    }
+
+    .team .recruit li img {
+        width: 50px;
+    }
+
+    .team .recruit li .tit {
+        font-size: 16px;
+        margin-top: 10px;
+    }
+
+    .team .recruit li .contact-btn {
+        width: 100px;
+        margin-top: 10px;
+    }
+
+    .team .recruit li .contact-btn p {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+}
+
+@media screen and (min-width:375px) {}
+
+@media screen and (min-width: 768px) {
+    .top_banner.mobile {
+        display: none;
+    }
+
+    .top_banner.pc {
+        display: block;
+    }
+
+    .top_banner {
+        height: 361px;
+        margin-top: -50px;
+    }
+
+    .team .part-title img {
+        height: 30px;
+    }
+
+    .team .part1 ul {
+        height: 22.2%;
+        padding: 0 2%;
+    }
+
+    .team .part1 ul li .icon {
+        width: 40px;
+    }
+
+    .team .part1 ul li p {
+        min-height: 48px;
+        font-size: 16px;
+        margin-top: 5px;
+    }
+
+    .team .recruit li img {
+        width: 100px;
+    }
+
+    .team .recruit li .tit {
+        font-size: 24px;
+        margin-top: 20px;
+    }
+
+    .team .recruit li .contact-btn {
+        width: 120px;
+        margin-top: 30px;
+    }
+
+    .team .recruit li .contact-btn p {
+        font-size: 14px;
+    }
+}
+
+@media screen and (min-width: 992px) {
+    .team .part1 ul li .icon {
+        width: 60px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .top_banner {
+        height: 495px;
+        margin-top: -110px;
+    }
+
+    .team .part2 ul li {
+        width: calc(25% - 10px);
+    }
+
+    .team .recruit li img {
+        width: 140px;
+    }
+
+    .team .recruit li .tit {
+        font-size: 30px;
+        margin-top: 30px;
+    }
+
+    .team .recruit li .contact-btn {
+        width: 172px;
+        margin-top: 40px;
+    }
+
+    .team .recruit li .contact-btn p {
+        font-size: 16px;
+        margin-bottom: 14px;
+    }
+}
+
+@media screen and (min-width: 1280px) {}
+
+@media screen and (min-width: 1440px) {
+    .team {
+        padding: 155px 0 112px;
+    }
+
+    .team .part1 ul li .icon {
+        width: 100px;
+    }
+
+    .team .part1 ul li p {
+        font-size: 18px;
+        margin-top: 18px;
+    }
+
+    .team .desc {
+        font-size: 22px;
+    }
+
+    .team .part2,
+    .team .part3 {
+        margin-top: 95px;
+    }
+
+    .team .part2 ul {
+        margin: 0;
+    }
+
+    .team .part2 ul li {
+        flex-direction: row;
+        width: 25%;
+        margin: 0;
+    }
+
+    .team .part2 ul li:nth-child(n+3) {
+        margin-top: 0;
+    }
+
+    .team .part2 ul li:nth-child(n+5) {
+        margin-top: 5px;
+    }
+
+    .team .part2 ul li:nth-child(n+5):not(:nth-child(n+9)) {
+        flex-direction: row-reverse;
+    }
+
+    .team .part2 ul li img {
+        flex: 107;
+        width: auto;
+    }
+
+    .team .part2 ul li .info {
+        flex: 91;
+        width: auto;
+        padding: 0;
+    }
+
+    .team .part2 ul li .info::before {
+        display: block;
+    }
+
+    .team .part2 ul li .info .cn {
+        font-size: 15px;
+        line-height: 20px;
+    }
+
+    .team .part2 ul li .info .en {
+        font-size: 9px;
+        line-height: 14px;
+    }
+
+    .team .recruit {
+        margin: 0 -18px;
+    }
+
+    .team .recruit li {
+        width: calc(50% - 36px);
+        margin: 0 18px;
+    }
+
+    .team .recruit li img {
+        width: 185px;
+    }
+
+    .team .recruit li .tit {
+        margin-top: 45px;
+    }
+
+    .team .recruit li .contact-btn {
+        margin-top: 98px;
+    }
+}
+
+@media screen and (min-width: 1680px) {
+    .team .part-title img {
+        height: 36px;
+    }
+}
+
+@media screen and (min-width: 1920px) {}

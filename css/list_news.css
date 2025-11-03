@@ -1,0 +1,493 @@
+.top_banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 495px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #fff;
+    margin-top: -110px;
+}
+
+.top_banner.mobile {
+    display: none;
+}
+
+.top_banner .en {
+    font-size: 52px;
+    font-weight: 700;
+    letter-spacing: 10px;
+}
+
+.top_banner .cn {
+    font-size: 22px;
+    word-spacing: 20px;
+    margin-top: 16px;
+}
+
+.news {
+    background-color: #f2edea;
+    padding: 155px 0 107px;
+}
+
+.news .news-box {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -32px;
+}
+
+.news .news-box li {
+    width: calc(50% - 64px);
+    aspect-ratio: 289/175;
+    margin: 0 32px;
+    position: relative;
+    cursor: pointer;
+}
+
+.news .news-box li:nth-child(n+3) {
+    margin-top: 28px;
+}
+
+.news .news-box li img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.news .news-box li .info {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 69px;
+    background-color: rgba(64, 64, 64, 0.85);
+    color: #fff;
+    padding: 0 40px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transition: all 0.3s;
+}
+
+.news .news-box li:hover .info {
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.news .news-box li .info .tit {
+    width: 100%;
+    text-align: right;
+    font-size: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.news .news-box li:hover .info .tit {
+    display: none;
+}
+
+.news .news-box li .info .cont {
+    display: none;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 33px;
+    font-size: 14px;
+}
+
+.news .news-box li:hover .info .cont {
+    display: -webkit-box;
+}
+
+.news .news-box li .info .more {
+    display: none;
+    align-items: center;
+    justify-content: center;
+    width: 161px;
+    aspect-ratio: 161/64;
+    margin-top: 40px;
+    border: 1px solid #fff;
+}
+
+.news .news-box li:hover .info .more {
+    display: flex;
+}
+
+.news .news-box li .info .more p {
+    margin-bottom: 14px;
+}
+
+.news .news-box li .info .more i {
+    display: block;
+    line-height: 5px;
+    font-size: 40px;
+}
+
+.news .news-list {
+    margin-top: 90px;
+}
+
+.news .news-list li {
+    display: flex;
+}
+
+.news .news-list li .left {
+    margin-right: 51px;
+    padding: 17px 34px 84px 0;
+    border-right: 1px solid #999;
+    position: relative;
+}
+
+.news .news-list li:last-child .left {
+    padding-bottom: 0;
+}
+
+.news .news-list li .date {
+    font-size: 20px;
+    color: #777;
+}
+
+.news .news-list li .left .icon {
+    width: 21px;
+    aspect-ratio: 1;
+    position: absolute;
+    top: 17px;
+    right: -12px;
+}
+
+.news .news-list li .right {
+    display: flex;
+    align-items: flex-start;
+    flex: 1;
+    padding: 17px 0 84px;
+    position: relative;
+}
+
+.news .news-list li:last-child .right {
+    padding-bottom: 0;
+}
+
+.news .news-list li .right .info {
+    flex: 1;
+    line-height: 33px;
+    padding-right: 208px;
+}
+
+.news .news-list li .right .info .tit {
+    font-size: 20px;
+    font-weight: 700;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.news .news-list li .right .info .cont {
+    font-size: 18px;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.news .news-list li .right .cover {
+    width: 112px;
+    aspect-ratio: 112/68;
+    transition: all 0.3s;
+}
+
+.news .news-list li .right:hover .cover {
+    transform: scale(1.2);
+}
+
+.news .pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #666;
+    margin-top: 80px;
+}
+
+.news .pagination .icon-zuojiantou {
+    margin-right: 32px;
+}
+
+.news .pagination .pages {
+    margin-left: 14px;
+}
+
+.news .pagination .pages span:first-child {
+    font-size: 18px;
+}
+
+.news .pagination .icon-youjiantou {
+    margin-left: 32px;
+}
+
+@media screen and (min-width:320px) {
+    .top_banner.pc {
+        display: none;
+    }
+
+    .top_banner.mobile {
+        display: block;
+    }
+
+    .top_banner {
+        height: 361px;
+        margin-top: -50px;
+    }
+
+    .news {
+        padding: 60px 0;
+    }
+
+    .news .news-box {
+        margin: 0;
+    }
+
+    .news .news-box li {
+        width: 100%;
+        margin: 0;
+    }
+
+    .news .news-box li:nth-child(n+2) {
+        margin-top: 15px;
+    }
+
+    .news .news-box li .info {
+        height: auto;
+        padding: 10px;
+    }
+
+    .news .news-box li .info .tit {
+        font-size: 14px;
+    }
+
+    .news .news-box li .info .cont {
+        line-height: normal;
+    }
+
+    .news .news-box li:hover .info .more {
+        width: 100px;
+    }
+
+    .news .news-box li .info .more p {
+        font-size: 12px;
+        margin-bottom: 5px;
+    }
+
+    .news .news-list {
+        margin-top: 50px;
+    }
+
+    .news .news-list li .left {
+        margin-right: 15px;
+        padding: 14px 10px 0px 0;
+    }
+
+    .news .news-list li .date {
+        font-size: 14px;
+    }
+
+    .news .news-list li .left .icon {
+        width: 16px;
+    }
+
+    .news .news-list li .right {
+        flex-direction: column-reverse;
+        padding: 14px 0 20px;
+    }
+
+    .news .news-list li .right .info {
+        line-height: normal;
+        margin-top: 10px;
+        padding-right: 0;
+    }
+
+    .news .news-list li .right .info .tit {
+        font-size: 16px;
+    }
+
+    .news .news-list li .right .info .cont {
+        font-size: 16px;
+        -webkit-line-clamp: 2;
+        margin-top: 5px;
+    }
+
+    .news .news-list li .right .cover {
+        width: 100%;
+    }
+
+    .news .pagination .icon-zuojiantou {
+        width: 20px;
+        margin-right: 15px;
+
+    }
+
+    .news .pagination .pages {
+        font-size: 12px;
+    }
+
+    .news .pagination .pages span:first-child {
+        font-size: 16px;
+    }
+
+    .news .pagination .icon-youjiantou {
+        width: 20px;
+        margin-left: 15px;
+    }
+}
+
+@media screen and (min-width:375px) {}
+
+@media screen and (min-width: 768px) {
+    .top_banner.mobile {
+        display: none;
+    }
+
+    .top_banner.pc {
+        display: block;
+    }
+
+    .top_banner {
+        height: 361px;
+        margin-top: -50px;
+    }
+
+    .news .news-box {
+        margin: 0 -32px;
+    }
+
+    .news .news-box li {
+        width: calc(50% - 64px);
+        margin: 0 32px;
+    }
+
+    .news .news-box li:nth-child(2) {
+        margin-top: 0;
+    }
+
+    .news .news-box li:nth-child(n+3) {
+        margin-top: 28px;
+    }
+
+    .news .news-box li .info {
+        height: 69px;
+        padding: 0 40px;
+    }
+
+    .news .news-box li .info .tit {
+        font-size: 18px;
+    }
+
+    .news .news-box li .info .cont {
+        line-height: 33px;
+    }
+
+    .news .news-box li:hover .info .more {
+        width: 161px;
+    }
+
+    .news .news-box li .info .more p {
+        font-size: 16px;
+        margin-bottom: 14px;
+    }
+
+    .news .news-list {
+        margin-top: 90px;
+    }
+
+    .news .news-list li .left {
+        margin-right: 51px;
+        padding: 17px 34px 84px 0;
+    }
+
+    .news .news-list li .date {
+        font-size: 20px;
+    }
+
+    .news .news-list li .left .icon {
+        width: 21px;
+    }
+
+    .news .news-list li .right {
+        flex-direction: row;
+        padding: 17px 0 84px;
+    }
+
+    .news .news-list li .right .info {
+        line-height: 33px;
+        margin-top: 0;
+        padding-right: 30px;
+    }
+
+    .news .news-list li .right .info .tit {
+        font-size: 20px;
+    }
+
+    .news .news-list li .right .info .cont {
+        font-size: 18px;
+        -webkit-line-clamp: 1;
+        margin-top: 0;
+    }
+
+    .news .news-list li .right .cover {
+        width: 112px;
+    }
+
+    .news .pagination .icon-zuojiantou {
+        width: 46px;
+        margin-right: 32px;
+    }
+
+    .news .pagination .pages {
+        font-size: 16px;
+    }
+
+    .news .pagination .pages span:first-child {
+        font-size: 18px;
+    }
+
+    .news .pagination .icon-youjiantou {
+        width: 46px;
+        margin-left: 32px;
+    }
+}
+
+@media screen and (min-width: 992px) {}
+
+@media screen and (min-width: 1024px) {
+    .top_banner {
+        height: 495px;
+        margin-top: -110px;
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .news .news-list li .right .info {
+        padding-right: 208px;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .news {
+        padding: 155px 0 107px;
+    }
+}
+
+@media screen and (min-width: 1680px) {
+    .news .container {
+        margin: 0 18%;
+    }
+}
+
+@media screen and (min-width: 1920px) {}

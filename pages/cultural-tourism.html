@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="renderer" content="webkit" />
+    <title>Cultural Tourism</title>
+    <link rel="icon" href="../images/icon-logo05.png" type="image/png" />
+    <meta name="keywords" content="Cultural Tourism" />
+    <meta name="description" content="Cultural Tourism" />
+    <meta name="author" content="maigex" />
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" type="text/css" href="../css/common.css" />
+    <link rel="stylesheet" type="text/css" href="../css/fonts.css" />
+    <link rel="stylesheet" type="text/css" href="../css/about.css" />
+    <script type="module" src="../js/my-header.js"></script>
+  </head>
+
+  <body class="mod_html5cut">
+    <my-header></my-header>
+
+    <div
+      class="top_banner pc"
+      style="background-image: url(../images/understand/about_banner.jpg)"
+    >
+      <!-- <p class="en">ABOUT US</p>
+		<p class="cn">關 / 於 / 我 / 們</p> -->
+    </div>
+    <div
+      class="top_banner mobile"
+      style="
+        background-image: url(../images/understand/about_banner_mobile.jpg);
+      "
+    >
+      <!-- <p class="en">ABOUT US</p>
+		<p class="cn">關 / 於 / 我 / 們</p> -->
+    </div>
+
+    <div
+      class="about"
+      style="background-image: url(../images/understand/about_whly_bg.png)"
+    >
+      <img
+        class="about_title pc"
+        src="../images/understand/about_whly_tit.png"
+        alt=""
+      />
+      <div class="container">
+        <img
+          class="about_title mobile"
+          src="../images/understand/about_whly_tit_mobile.png"
+          alt=""
+        />
+      </div>
+      <div class="container clearfix">
+        <ul>
+          <li>
+            <a>
+              <div
+                class="part_title"
+                style="
+                  background-image: url(../images/understand/about_djwl_bg.png);
+                  background-color: #014099;
+                "
+              >
+                <!-- <img class="logo" src="/themes/default_en-us/Public/assets/images/logo_djwl.png" alt="">
+							<p class="title">
+								<span>大</span>
+								<span>/</span>
+								<span>覺</span>
+								<span>/</span>
+								<span>文</span>
+								<span>/</span>
+								<span>旅</span>
+							</p>
+							<p class="subhead">新興國際文旅品牌</p> -->
+              </div>
+              <div class="part_content">
+                <img
+                  class="cover"
+                  src="../images/understand/about_djwl.png"
+                  alt=""
+                />
+                <p>
+                  With culture at its core, we focus on the deep needs of new
+                  consumer groups for quality living and spiritual fulfillment
+                  through a contemporary lens. Connecting our group’s cultural
+                  tourism offerings, we provide a wide range of products and
+                  services, including meditation retreats, cultural travel,
+                  overseas tours, and study tours, both domestically and
+                  internationally.
+                </p>
+              </div>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="container">
+        <p class="copyright">©COPYRIGHT 2012-2025 ALL RIGHTS RESERVED</p>
+        <img class="gotop" src="../images/gotop.png" alt="" />
+        <div class="nav">
+          <ul>
+            <li>
+              <a href="https://dajuecollection.ca/" target="_blank"> Shop </a>
+            </li>
+            <li>
+              <a href="./offline.html"> In-Store Experience </a>
+            </li>
+            <li>
+              <a href="./contact-us.html"> Contact Us </a>
+            </li>
+          </ul>
+
+          <div class="wechat">
+            <i class="iconfont icon-weixin"></i>
+            <img class="qrcode" src="../images/qrcode.png" alt="" />
+          </div>
+        </div>
+
+        <div class="wechat mobile">
+          <i class="iconfont icon-weixin"></i>
+          <img class="qrcode" src="../images/qrcode.png" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/jquery.js"></script>
+    <script
+      src="../js/layer/layer.js"
+      type="text/javascript"
+    ></script>
+    <script>
+      $(".header .nav-btn").click(function () {
+        if ($(".header .header-r").hasClass("active")) {
+          $(".header .header-r").removeClass("active");
+        } else {
+          $(".header .header-r").addClass("active");
+        }
+      });
+
+      $(".header .area-btn").click(function () {
+        if ($(".header .header-r").hasClass("active")) {
+          $(".header .header-r").removeClass("active");
+        } else {
+          $(".header .header-r").addClass("active");
+        }
+      });
+
+      // 手機導航開始
+      $(".header.mobile .area-btn").click(function () {
+        if ($(".header.mobile .header-l").hasClass("active")) {
+          $(".header.mobile .header-l").removeClass("active");
+        } else {
+          $(".header.mobile .header-l").addClass("active");
+        }
+      });
+      $(".header.mobile .nav>li>p").click(function () {
+        if ($(this).parent().find(".subnav-box").hasClass("active")) {
+          $(this).parent().find(".subnav-box").removeClass("active");
+        } else {
+          $(".header.mobile .nav>li .subnav-box").removeClass("active");
+          $(this).parent().find(".subnav-box").addClass("active");
+        }
+      });
+      $(".header.mobile .search-btn").click(function () {
+        if ($(".header.mobile .search").hasClass("active")) {
+          $(".header.mobile .search").removeClass("active");
+        } else {
+          $(".header.mobile .search").addClass("active");
+        }
+      });
+      // 手機導航結束
+      $(".footer .gotop").on("click", function () {
+        $("body, html").stop().animate(
+          {
+            scrollTop: 0,
+          },
+          300
+        );
+      });
+      $(".footer .wechat.mobile i").click(function () {
+        if ($(".footer .wechat.mobile").hasClass("active")) {
+          $(".footer .wechat.mobile").removeClass("active");
+        } else {
+          $(".footer .wechat.mobile").addClass("active");
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,87 @@
+@font-face {
+    font-family: "iconfont";
+    /* Project id 4787270 */
+    src: url('//at.alicdn.com/t/c/font_4787270_3vy9emo18qi.woff2?t=1740476955999') format('woff2'),
+        url('//at.alicdn.com/t/c/font_4787270_3vy9emo18qi.woff?t=1740476955999') format('woff'),
+        url('//at.alicdn.com/t/c/font_4787270_3vy9emo18qi.ttf?t=1740476955999') format('truetype');
+}
+
+.iconfont {
+    font-family: "iconfont" !important;
+    font-size: 16px;
+    font-style: normal;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-googleditu:before {
+    content: "\e643";
+}
+
+.icon-quandian:before {
+    content: "\e62f";
+}
+
+.icon-shangjiantou:before {
+    content: "\e621";
+}
+
+.icon-sousuo1:before {
+    content: "\e652";
+}
+
+.icon-yuyan:before {
+    content: "\e85f";
+}
+
+.icon-chenggong:before {
+    content: "\e623";
+}
+
+.icon-shibai:before {
+    content: "\e624";
+}
+
+.icon-chahao:before {
+    content: "\e625";
+}
+
+.icon-sousuo:before {
+    content: "\e65a";
+}
+
+.icon-weixin:before {
+    content: "\e604";
+}
+
+.icon-whatsapp:before {
+    content: "\e7d6";
+}
+
+.icon-Instagram:before {
+    content: "\ee49";
+}
+
+.icon-dianhua:before {
+    content: "\e601";
+}
+
+.icon-shijian:before {
+    content: "\e66a";
+}
+
+.icon-facebook:before {
+    content: "\e602";
+}
+
+.icon-dizhi:before {
+    content: "\e603";
+}
+
+.icon-youxiang:before {
+    content: "\e667";
+}
+
+.icon-youjiantou:before {
+    content: "\e600";
+}

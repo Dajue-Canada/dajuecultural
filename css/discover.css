@@ -1,0 +1,1137 @@
+.top_banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 495px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #fff;
+    margin-top: -110px;
+}
+
+.top_banner.mobile {
+    display: none;
+}
+
+.top_banner .en {
+    font-size: 52px;
+    font-weight: 700;
+    letter-spacing: 10px;
+}
+
+.top_banner .cn {
+    font-size: 22px;
+    word-spacing: 20px;
+    margin-top: 16px;
+}
+
+.discover {
+    min-height: 100vh;
+    background-color: #f2edea;
+    padding-bottom: 173px;
+}
+
+.discover .part-title {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.discover .part-title img {
+    height: 36px;
+}
+
+.discover .part1 {
+    width: 100%;
+    aspect-ratio: 192/125;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    padding: 155px 0 290px;
+}
+
+.discover .part1 .info {
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+    font-family: 'SourceHanSerifSC-Heavy';
+    margin-top: 110px;
+    padding: 0 60px 0 150px;
+}
+
+/* .discover .part1 .info ul {
+    margin-top: 5%;
+} */
+
+.discover .part1 .info ul li {
+    width: 194px;
+    aspect-ratio: 194/34;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-color: #bcad9a;
+    color: #fff;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.discover .part1 .info ul li:hover {
+    transform: scale(1.1);
+}
+
+.discover .part1 .info ul li:nth-child(2n) {
+    background-color: #9d8a70;
+}
+
+.discover .part1 .info ul li:nth-child(n+2) {
+    margin-top: 50px;
+}
+
+.discover .part1 .info ul li p {
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 6px;
+    margin-right: -6px;
+}
+
+.discover .part1 .info .desc.pc {
+    width: 705px;
+    aspect-ratio: 723/614;
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+.discover .part2 {
+    margin-top: 20px;
+}
+
+.discover .part2 .info {
+    line-height: 33px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.discover .part2 .info .tit {
+    height: 37px;
+    background-size: auto;
+    background-repeat: no-repeat;
+    background-position: center;
+    /* font-family: 'SourceHanSerifSC-Heavy';
+    font-size: 35px; */
+}
+
+.discover .part2 .info .desc {
+    font-size: 22px;
+    line-height: 33px;
+    color: #3e3e3e;
+    margin-top: 105px;
+}
+
+.discover .part2 .info ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 78px;
+}
+
+.discover .part2 .info ul li {
+    width: 754px;
+    cursor: pointer;
+}
+
+.discover .part2 .info ul li:nth-child(n+2) {
+    margin-top: 28px;
+}
+
+.discover .part2 .info ul li .tit_bg {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    aspect-ratio: 377/79;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #937f63;
+}
+
+.discover .part2 .info ul li:nth-child(2) .tit_bg {
+    color: #c11c24;
+}
+
+.discover .part2 .info ul li .tit_bg span {
+    width: 65%;
+    font-family: 'SourceHanSerifSC-Heavy';
+    font-size: 28px;
+    text-align-last: justify
+}
+
+.discover .part2 .info ul li .emphasis {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    height: 0;
+    background-color: #ab7e5b;
+    color: #fff;
+    text-align: left;
+    overflow: hidden;
+    transition: all 0.3s;
+}
+
+.discover .part2 .info ul li:hover .emphasis {
+    height: auto;
+    line-height: 48px;
+    font-size: 20px;
+    padding: 44px 75px 44px 94px;
+}
+
+.discover .part3 {
+    margin-top: 100px;
+}
+
+.discover .part3 .container {
+    height: 100%;
+    position: relative;
+}
+
+.discover .part3 .bg {
+    aspect-ratio: 1920/985;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin-top: 100px;
+}
+
+.discover .part3 .emphasis li {
+    display: flex;
+    align-items: center;
+    color: #3e3e3e;
+}
+
+.discover .part3 .emphasis li i {
+    font-size: 16px;
+}
+
+.discover .part3 .emphasis li p {
+    font-size: 22px;
+    line-height: 33px;
+    /* margin-left: 11px; */
+}
+
+.discover .part3 .timeline {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-top: -40px;
+}
+
+.discover .part3 .timeline li {
+    float: left;
+    flex: 1;
+    padding-right: 20px;
+    position: relative;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.discover .part3 .timeline li:nth-child(1) {
+    margin-top: 290px;
+}
+
+.discover .part3 .timeline li:nth-child(2) {
+    margin-top: 130px;
+}
+
+.discover .part3 .timeline li:nth-child(3) {
+    margin-top: 260px;
+}
+
+.discover .part3 .timeline li:nth-child(4) {
+    margin-top: 110px;
+}
+
+.discover .part3 .timeline li::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background-color: #937f63;
+    position: absolute;
+    bottom: -20px;
+    left: 0;
+}
+
+.discover .part3 .timeline li::after {
+    content: '';
+    width: 2px;
+    height: 112px;
+    background-color: #937f63;
+    position: absolute;
+    bottom: -130px;
+    left: 2px;
+}
+
+.discover .part3 .timeline li:nth-child(2)::after {
+    height: 212px;
+    bottom: -230px;
+}
+
+.discover .part3 .timeline li:nth-child(3)::after {
+    height: 82px;
+    bottom: -100px;
+}
+
+.discover .part3 .timeline li:nth-child(4)::after {
+    height: 172px;
+    bottom: -190px;
+}
+
+.discover .part3 .timeline li:nth-child(5)::after {
+    height: 232px;
+    bottom: -250px;
+}
+
+.discover .part3 .timeline li .year {
+    font-family: fantasy;
+    font-size: 35px;
+    /* font-weight: 700; */
+    color: #c11c24;
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    position: relative;
+    transition: all 0.3s;
+}
+
+.discover .part3 .timeline li:hover .year {
+    font-size: 50px;
+}
+
+.discover .part3 .timeline li .year::before {
+    content: '';
+    width: 24px;
+    height: 2px;
+    background-color: #937f63;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.discover .part3 .timeline li .tit {
+    font-size: 24px;
+    font-weight: 700;
+    color: #937f63;
+}
+
+.discover .part3 .timeline li:hover .tit {
+    font-size: 28px;
+}
+
+.discover .part3 .timeline li .tit img {
+    height: 24px;
+    transition: all 0.3s;
+}
+
+.discover .part3 .timeline li:hover .tit img {
+    height: 28px;
+}
+
+.discover .part3 .timeline li .desc {
+    color: #3e3e3e;
+    line-height: 25px;
+    margin-top: 20px;
+    transition: all 0.3s;
+}
+
+.discover .part3 .timeline li:hover .desc {
+    font-size: 20px;
+}
+
+.discover .part4 .bg {
+    aspect-ratio: 791/425;
+    background-size: 100%;
+    background-repeat: no-repeat;
+    margin-top: 45px;
+}
+
+@media screen and (min-width:320px) {
+    .top_banner.pc {
+        display: none;
+    }
+
+    .top_banner.mobile {
+        display: block;
+    }
+
+    .top_banner {
+        height: 361px;
+        margin-top: -50px;
+    }
+
+    .discover {
+        padding-bottom: 60px;
+    }
+
+    .discover .part-title img {
+        height: 24px;
+    }
+
+    .discover .part1 {
+        background-size: 0;
+        padding: 30px 0;
+    }
+
+    .discover .part1 .info {
+        flex-direction: column;
+        margin-top: 20px;
+        padding: 0;
+    }
+
+    .discover .part1 .info ul {
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0 -10px;
+    }
+
+    .discover .part1 .info ul li {
+        width: calc(50% - 20px);
+        margin: 0 10px;
+
+    }
+
+    .discover .part1 .info ul li:nth-child(n+2) {
+        margin-top: 0;
+    }
+
+    .discover .part1 .info ul li:nth-child(n+3) {
+        margin-top: 20px;
+    }
+
+    .discover .part1 .info .desc.mobile {
+        font-size: 18px;
+        line-height: 50px;
+        color: #937f63;
+        margin-top: 30px;
+    }
+
+    .discover .part1 .info .desc.mobile span {
+        font-size: 32px;
+        color: #c11c24;
+    }
+
+    .discover .part1 .info .desc.pc {
+        display: none;
+    }
+
+    .discover .part2 .info {
+        margin-top: 20px;
+    }
+
+    .discover .part2 .info .tit {
+        height: 20px;
+        background-size: contain;
+    }
+
+    .discover .part2 .info .desc {
+        font-size: 16px;
+        line-height: normal;
+        margin-top: 10px;
+    }
+
+    .discover .part2 .info ul {
+        margin-top: 20px;
+    }
+
+    .discover .part2 .info ul li {
+        width: 100%;
+    }
+
+    .discover .part2 .info ul li:nth-child(n+2) {
+        margin-top: 20px;
+    }
+
+    .discover .part2 .info ul li .tit_bg {
+        background-size: 130%;
+    }
+
+    .discover .part2 .info ul li:hover .emphasis {
+        font-size: 16px;
+        line-height: normal;
+        padding: 15px;
+    }
+
+    .discover .part3 {
+        margin-top: 50px;
+    }
+
+    .discover .part3 .bg {
+        aspect-ratio: auto;
+        background-size: 0;
+        margin-top: 20px;
+    }
+
+    .discover .part3 .emphasis li p {
+        font-size: 18px;
+        line-height: normal;
+    }
+
+    .discover .part3 .timeline {
+        flex-wrap: wrap;
+        margin-top: 20px;
+    }
+
+    .discover .part3 .timeline li {
+        flex: unset;
+        width: 100%;
+    }
+
+    .discover .part3 .timeline li:nth-child(1),
+    .discover .part3 .timeline li:nth-child(2),
+    .discover .part3 .timeline li:nth-child(3),
+    .discover .part3 .timeline li:nth-child(4) {
+        margin-top: 0;
+    }
+
+    .discover .part3 .timeline li:nth-child(n+2) {
+        margin-top: 20px;
+    }
+
+    .discover .part3 .timeline li::before,
+    .discover .part3 .timeline li::after {
+        display: none;
+    }
+
+    .discover .part3 .timeline li .year {
+        font-size: 20px;
+        margin-bottom: 5px;
+        padding-bottom: 5px;
+    }
+
+    .discover .part3 .timeline li:hover .year {
+        font-size: 26px;
+    }
+
+    .discover .part3 .timeline li .tit {
+        font-size: 18px;
+    }
+
+    .discover .part3 .timeline li:hover .tit {
+        font-size: 20px;
+    }
+
+    .discover .part3 .timeline li .desc {
+        line-height: normal;
+        margin-top: 10px;
+    }
+
+    .discover .part3 .timeline li:hover .desc {
+        font-size: 18px;
+    }
+
+    .discover .part4 {
+        margin-top: 50px;
+    }
+
+    .discover .part4 .bg.pc {
+        display: none;
+    }
+
+    .discover .part4 .bg.mobile {
+        aspect-ratio: unset;
+        background-size: cover;
+        margin-top: 20px;
+    }
+
+    .discover .part4 ul {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 10px;
+    }
+
+    .discover .part4 ul li:nth-child(n+2) {
+        margin-top: 15px;
+    }
+
+    .discover .part4 ul li .tit {
+        font-size: 18px;
+        color: #c11c24;
+    }
+
+    .discover .part4 ul li .desc {
+        font-size: 16px;
+        line-height: 30px;
+        color: #333;
+    }
+}
+
+@media screen and (min-width:375px) {}
+
+@media screen and (min-width: 768px) {
+    .top_banner.mobile {
+        display: none;
+    }
+
+    .top_banner.pc {
+        display: block;
+    }
+
+    .top_banner {
+        height: 361px;
+        margin-top: -50px;
+    }
+
+    .discover .part1 {
+        background-size: 100%;
+        padding: 80px 0;
+    }
+
+    .discover .part-title img {
+        height: 30px;
+    }
+
+    .discover .part1 .info {
+        flex-direction: row;
+        margin-top: 50px;
+    }
+
+    .discover .part1 .info .desc.mobile {
+        display: none;
+    }
+
+    .discover .part1 .info .desc.pc {
+        display: block;
+        width: 65%;
+    }
+
+    .discover .part1 .info ul {
+        display: block;
+        margin: 0;
+    }
+
+    .discover .part1 .info ul li {
+        width: 194px;
+        margin: 0;
+    }
+
+    .discover .part1 .info ul li:nth-child(n+2) {
+        margin-top: 50px;
+    }
+
+    .discover .part2 .info {
+        margin-top: 50px;
+    }
+
+    .discover .part2 .info .tit {
+        height: 30px;
+    }
+
+    .discover .part2 .info .desc {
+        font-size: 20px;
+        line-height: 30px;
+        margin-top: 30px;
+    }
+
+    .discover .part2 .info ul {
+        margin-top: 50px;
+    }
+
+    .discover .part2 .info ul li {
+        width: 100%;
+    }
+
+    .discover .part2 .info ul li .tit_bg {
+        background-size: cover;
+    }
+
+    .discover .part2 .info ul li:hover .emphasis {
+        line-height: 48px;
+        font-size: 20px;
+        padding: 30px;
+    }
+
+    .discover .part3 .bg {
+        margin-top: 50px;
+    }
+
+    .discover .part3 .timeline li:nth-child(n+2) {
+        margin-top: 30px;
+    }
+
+    .discover .part3 .timeline li .year {
+        font-size: 35px;
+        margin-bottom: 15px;
+        padding-bottom: 10px;
+    }
+
+    .discover .part3 .timeline li:hover .year {
+        font-size: 50px;
+    }
+
+    .discover .part3 .timeline li .tit {
+        font-size: 24px;
+    }
+
+    .discover .part3 .timeline li:hover .tit {
+        font-size: 28px;
+    }
+
+    .discover .part3 .timeline li .desc {
+        line-height: 25px;
+        margin-top: 20px;
+    }
+
+    .discover .part3 .timeline li:hover .desc {
+        font-size: 20px;
+    }
+
+    .discover .part4 ul {
+        padding: 40px;
+    }
+
+    .discover .part4 ul li .tit {
+        font-size: 30px;
+    }
+
+    .discover .part4 ul li .desc {
+        font-size: 20px;
+        line-height: 40px;
+    }
+}
+
+@media screen and (min-width: 992px) {}
+
+@media screen and (min-width: 1024px) {
+    .top_banner {
+        height: 495px;
+        margin-top: -110px;
+    }
+
+    .discover .part2 .info ul {
+        margin-top: 78px;
+    }
+
+    .discover .part2 .info ul li {
+        width: 754px;
+    }
+
+    .discover .part2 .info ul li:nth-child(n+2) {
+        margin-top: 28px;
+    }
+
+    .discover .part2 .info ul li:hover .emphasis {
+        padding: 44px 75px 44px 94px;
+    }
+
+    .discover .part3 .emphasis li p {
+        font-size: 22px;
+        line-height: 33px;
+    }
+
+    .discover .part3 .timeline {
+        margin: 20px -15px 0;
+    }
+
+    .discover .part3 .timeline li {
+        width: calc(50% - 30px);
+        margin: 0 15px;
+    }
+
+    .discover .part3 .timeline li:nth-child(2) {
+        margin-top: 0;
+    }
+
+    .discover .part4 .bg.mobile {
+        display: none;
+    }
+
+    .discover .part4 .bg.pc {
+        display: block;
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .discover .part1 .info .desc.pc {
+        width: 705px;
+    }
+}
+
+@media screen and (min-width: 1440px) {
+    .discover {
+        padding-bottom: 173px;
+    }
+
+    .discover .part3 {
+        margin-top: 100px;
+    }
+
+    .discover .part3 .bg {
+        aspect-ratio: 1920 / 985;
+        background-size: 100%;
+        margin-top: 100px;
+    }
+
+    .discover .part3 .timeline {
+        margin-top: -40px;
+    }
+
+    .discover .part3 .timeline li {
+        flex: 1;
+        width: auto;
+    }
+
+    .discover .part3 .timeline li:nth-child(n+2) {
+        margin-top: 0;
+    }
+
+    .discover .part3 .timeline li:nth-child(1) {
+        margin-top: 118px;
+    }
+
+    .discover .part3 .timeline li:nth-child(2) {
+        margin-top: 60px;
+    }
+
+    .discover .part3 .timeline li:nth-child(3) {
+        margin-top: 100px;
+    }
+
+    .discover .part3 .timeline li::before,
+    .discover .part3 .timeline li::after {
+        display: block;
+    }
+
+    .discover .part3 .timeline li::after {
+        height: 60px;
+        bottom: -80px;
+    }
+
+    .discover .part3 .timeline li:nth-child(4) {
+        margin-top: 40px;
+    }
+
+    .discover .part3 .timeline li:nth-child(2)::after {
+        height: 70px;
+        bottom: -90px;
+    }
+
+    .discover .part3 .timeline li:nth-child(3)::after {
+        height: 40px;
+        bottom: -60px;
+    }
+
+    .discover .part3 .timeline li:nth-child(4)::after {
+        height: 20px;
+        bottom: -40px;
+    }
+
+    .discover .part3 .timeline li:nth-child(5)::after {
+        height: 20px;
+        bottom: -40px;
+    }
+
+    .discover .part4 {
+        margin-top: 0;
+    }
+}
+
+@media (min-width: 1680px) {
+    .discover .part-title img {
+        height: 36px;
+    }
+
+    .discover .part1 {
+        padding: 155px 0 290px;
+    }
+
+    .discover .part1 .info {
+        margin-top: 110px;
+        padding: 0 60px 0 150px;
+    }
+
+    .discover .part2 .info .tit {
+        height: 37px;
+    }
+
+    .discover .part2 .info .desc {
+        font-size: 22px;
+        line-height: 33px;
+        margin-top: 105px;
+    }
+
+    .discover .part3 .timeline li:nth-child(1) {
+        margin-top: 250px;
+    }
+
+    .discover .part3 .timeline li:nth-child(2) {
+        margin-top: 130px;
+    }
+
+    .discover .part3 .timeline li:nth-child(3) {
+        margin-top: 200px;
+    }
+
+    .discover .part3 .timeline li:nth-child(4) {
+        margin-top: 110px;
+    }
+
+    .discover .part3 .timeline li:nth-child(2)::after {
+        height: 130px;
+        bottom: -150px;
+    }
+
+    .discover .part3 .timeline li:nth-child(4)::after {
+        height: 80px;
+        bottom: -100px;
+    }
+
+    .discover .part3 .timeline li:nth-child(5)::after {
+        height: 70px;
+        bottom: -90px;
+    }
+}
+
+@media screen and (min-width: 1910px) {
+    .discover .part3 .bg {
+        margin-top: 100px;
+    }
+
+    .discover .part3 .timeline {
+        margin-top: -40px;
+    }
+
+    .discover .part3 .timeline li:nth-child(1) {
+        margin-top: 290px;
+    }
+
+    .discover .part3 .timeline li:nth-child(2) {
+        margin-top: 130px;
+    }
+
+    .discover .part3 .timeline li:nth-child(3) {
+        margin-top: 260px;
+    }
+
+    .discover .part3 .timeline li::after {
+        height: 112px;
+        bottom: -130px;
+    }
+
+    .discover .part3 .timeline li:nth-child(2)::after {
+        height: 212px;
+        bottom: -230px;
+    }
+
+    .discover .part3 .timeline li:nth-child(3)::after {
+        height: 82px;
+        bottom: -100px;
+    }
+
+    .discover .part3 .timeline li:nth-child(4)::after {
+        height: 172px;
+        bottom: -190px;
+    }
+
+    .discover .part3 .timeline li:nth-child(5)::after {
+        height: 232px;
+        bottom: -250px;
+    }
+
+    .discover .part3 .timeline li:hover .year {
+        font-size: 50px;
+    }
+}
+
+@media screen and (min-width: 2560px) {
+    .discover .part-title img {
+        height: 47px;
+    }
+
+    .discover .part1 .info ul li {
+        width: 350px;
+    }
+
+    .discover .part1 .info .desc.pc {
+        width: 1050px;
+    }
+
+    .discover .part3 .emphasis li i {
+        font-size: 20px;
+    }
+
+    .discover .part3 .emphasis li p {
+        line-height: 43px;
+        font-size: 28px;
+    }
+
+    .discover .part3 .timeline {
+        margin-top: -6px;
+    }
+
+    .discover .part3 .timeline li::after {
+        height: 213px;
+        bottom: -233px;
+    }
+
+    .discover .part3 .timeline li:nth-child(2)::after {
+        height: 335px;
+        bottom: -355px;
+    }
+
+    .discover .part3 .timeline li:nth-child(3)::after {
+        height: 180px;
+        bottom: -200px;
+    }
+
+    .discover .part3 .timeline li:nth-child(4)::after {
+        height: 220px;
+        bottom: -240px;
+    }
+
+    .discover .part3 .timeline li:nth-child(5)::after {
+        height: 290px;
+        bottom: -310px;
+    }
+
+    .discover .part3 .timeline li:nth-child(1) {
+        margin-top: 377px;
+    }
+
+    .discover .part3 .timeline li:nth-child(2) {
+        margin-top: 169px;
+    }
+
+    .discover .part3 .timeline li:nth-child(3) {
+        margin-top: 338px;
+    }
+
+    .discover .part3 .timeline li:nth-child(4) {
+        margin-top: 143px;
+    }
+
+    .discover .part3 .timeline li .year {
+        font-size: 45px;
+    }
+
+    .discover .part3 .timeline li .year::before {
+        width: 31px;
+    }
+
+    .discover .part3 .timeline li:hover .year {
+        font-size: 65px;
+    }
+
+    .discover .part3 .timeline li .tit {
+        font-size: 31px;
+    }
+
+    .discover .part3 .timeline li:hover .tit {
+        font-size: 36px;
+    }
+
+    .discover .part3 .timeline li .desc {
+        font-size: 20px;
+        line-height: 32px;
+    }
+
+    .discover .part3 .timeline li:hover .desc {
+        font-size: 26px;
+    }
+}
+
+@media screen and (min-width: 3840px) {
+    .discover .part-title img {
+        height: 72px;
+    }
+
+    .discover .part1 .info ul li {
+        width: 388px;
+    }
+
+    .discover .part1 .info .desc.pc {
+        width: 1410px;
+    }
+
+    .discover .part3 .emphasis li i {
+        font-size: 32px;
+    }
+
+    .discover .part3 .emphasis li p {
+        line-height: normal;
+        font-size: 44px;
+    }
+
+    .discover .part3 .timeline {
+        margin-top: 20px;
+    }
+
+    .discover .part3 .timeline li::after {
+        height: 328px;
+        bottom: -348px;
+    }
+
+    .discover .part3 .timeline li::after {
+        height: 220px;
+        bottom: -240px;
+    }
+
+    .discover .part3 .timeline li:nth-child(2)::after {
+        height: 516px;
+        bottom: -536px;
+    }
+
+    .discover .part3 .timeline li:nth-child(4)::after {
+        height: 310px;
+        bottom: -330px;
+    }
+
+    .discover .part3 .timeline li:nth-child(5)::after {
+        height: 350px;
+        bottom: -370px;
+    }
+
+    .discover .part3 .timeline li:nth-child(1) {
+        margin-top: 580px;
+    }
+
+    .discover .part3 .timeline li:nth-child(2) {
+        margin-top: 260px;
+    }
+
+    .discover .part3 .timeline li:nth-child(3) {
+        margin-top: 520px;
+    }
+
+    .discover .part3 .timeline li:nth-child(4) {
+        margin-top: 220px;
+    }
+
+    .discover .part3 .timeline li .year {
+        font-size: 90px;
+    }
+
+    .discover .part3 .timeline li .year::before {
+        width: 48px;
+    }
+
+    .discover .part3 .timeline li:hover .year {
+        font-size: 120px;
+    }
+
+    .discover .part3 .timeline li .tit {
+        font-size: 48px;
+    }
+
+    .discover .part3 .timeline li:hover .tit {
+        font-size: 56px;
+    }
+
+    .discover .part3 .timeline li .desc {
+        font-size: 32px;
+        line-height: 50px;
+    }
+
+    .discover .part3 .timeline li:hover .desc {
+        font-size: 40px;
+    }
+}

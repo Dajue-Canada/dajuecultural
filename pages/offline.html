@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="renderer" content="webkit" />
+    <title>大覺文化</title>
+    <link rel="icon" href="../images/icon-logo05.png" type="image/png" />
+    <meta name="keywords" content="大覺文化" />
+    <meta name="description" content="大覺文化" />
+    <meta name="author" content="maigex" />
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" type="text/css" href="../css/common.css" />
+    <link rel="stylesheet" type="text/css" href="../css/fonts.css" />
+    <link rel="stylesheet" type="text/css" href="../css/offline.css" />
+    <script type="module" src="../js/my-header.js"></script>
+  </head>
+
+  <body class="mod_html5cut">
+    <my-header></my-header>
+
+    <div
+      class="top_banner pc"
+      style="background-image: url(../images/offline/offline_banner.jpg)"
+    >
+      <!-- <p class="en">CONTACT US</p>
+		<p class="cn">聯 / 繫 / 我 / 們</p> -->
+    </div>
+    <div
+      class="top_banner mobile"
+      style="background-image: url(../images/offline/offline_banner_mobile.jpg)"
+    >
+      <!-- <p class="en">CONTACT US</p>
+		<p class="cn">聯 / 繫 / 我 / 們</p> -->
+    </div>
+
+    <div class="offline">
+      <div class="container clearfix">
+        <div class="search">
+          <form class="store">
+            <input type="text" id="storename" placeholder="Store Name" />
+            <i
+              class="iconfont icon-sousuo1"
+              style="cursor: pointer"
+              id="sibbtn"
+            ></i>
+          </form>
+
+          <div class="other">
+            <form class="store">
+              <input
+                type="text"
+                name="countryName"
+                id="countryName"
+                placeholder="Country"
+                onfocus="countryFocus(this)"
+              />
+              <select
+                name="countrySe"
+                id="countrySe"
+                onchange="changeCountry(this)"
+                size="5"
+                style="display: none"
+              >
+                <option value="5">China</option>
+                <option value="6">Canada</option>
+              </select>
+              <img
+                class="xiajiantou"
+                src="../images/offline/icon-xiajiantou.png"
+                alt=""
+              />
+            </form>
+            <form class="store">
+              <input
+                type="text"
+                name="regionName"
+                id="regionName"
+                placeholder="Region"
+                onfocus="regionFocus(this)"
+              />
+              <select
+                name="regionSe"
+                id="regionSe"
+                onchange="changeRegion(this)"
+                size="5"
+                style="display: none"
+              ></select>
+              <img
+                class="xiajiantou"
+                src="../images/offline/icon-xiajiantou.png"
+                alt=""
+              />
+            </form>
+          </div>
+        </div>
+
+        <div class="map" id="dituContent"></div>
+
+        <ul class="storeInfo">
+          <li>
+            <div class="tit">
+              <div>
+                <p class="en">Phone</p>
+                <p class="cn">聯繫電話：</p>
+              </div>
+              <img
+                class="icon"
+                src="../images/offline/icon-phone2.png"
+                alt=""
+              />
+            </div>
+            <p id="boxmobile" class="cont">（672）-833-2899</p>
+          </li>
+          <li>
+            <div class="tit">
+              <div>
+                <p class="en">Address</p>
+                <p class="cn">門店地址：</p>
+              </div>
+              <img
+                class="icon"
+                src="../images/offline/icon-address2.png"
+                alt=""
+              />
+            </div>
+            <p id="boxaddress" class="cont">
+              2699 Granville St., Vancouver, BC V6H 3H2
+            </p>
+          </li>
+          <li>
+            <div class="tit">
+              <div>
+                <p class="en">Opening Hours</p>
+                <p class="cn">營業時間：</p>
+              </div>
+              <img
+                class="icon"
+                src="../images/offline/icon-shijian.png"
+                alt=""
+              />
+            </div>
+            <p id="boxyytimes" class="cont">
+              Monday 11:30 a.m.–6:30 p.m.<br />Tuesday 11:30 a.m.–6:30 p.m.<br />Wednesday
+              11:30 a.m.–6:30 p.m.<br />Thursday 11:30 a.m.–6:30 p.m.<br />Friday
+              11:30 a.m.–6:30 p.m.<br />Saturday 11:30 a.m.–6:30 p.m.<br />Sunday
+              11:30 a.m.–6:30 p.m.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="container">
+        <p class="copyright">©COPYRIGHT 2012-2025 ALL RIGHTS RESERVED</p>
+        <img class="gotop" src="../images/gotop.png" alt="" />
+        <div class="nav">
+          <ul>
+            <li>
+              <a href="https://dajuecollection.ca/" target="_blank"> Shop </a>
+            </li>
+            <li>
+              <a href="./offline.html"> In-Store Experience </a>
+            </li>
+            <li>
+              <a href="./contact-us.html"> Contact Us </a>
+            </li>
+          </ul>
+
+          <div class="wechat">
+            <i class="iconfont icon-weixin"></i>
+            <img class="qrcode" src="../images/qrcode.png" alt="" />
+          </div>
+        </div>
+
+        <div class="wechat mobile">
+          <i class="iconfont icon-weixin"></i>
+          <img class="qrcode" src="../images/qrcode.png" alt="" />
+        </div>
+      </div>
+    </div>
+
+    <script src="../js/jquery.js"></script>
+    <script src="../js/layer/layer.js?v=22.1.1" type="text/javascript"></script>
+    <script>
+      $(".header .nav-btn").click(function () {
+        if ($(".header .header-r").hasClass("active")) {
+          $(".header .header-r").removeClass("active");
+        } else {
+          $(".header .header-r").addClass("active");
+        }
+      });
+
+      $(".header .area-btn").click(function () {
+        if ($(".header .header-r").hasClass("active")) {
+          $(".header .header-r").removeClass("active");
+        } else {
+          $(".header .header-r").addClass("active");
+        }
+      });
+
+      // 手機導航開始
+      $(".header.mobile .area-btn").click(function () {
+        if ($(".header.mobile .header-l").hasClass("active")) {
+          $(".header.mobile .header-l").removeClass("active");
+        } else {
+          $(".header.mobile .header-l").addClass("active");
+        }
+      });
+      $(".header.mobile .nav>li>p").click(function () {
+        if ($(this).parent().find(".subnav-box").hasClass("active")) {
+          $(this).parent().find(".subnav-box").removeClass("active");
+        } else {
+          $(".header.mobile .nav>li .subnav-box").removeClass("active");
+          $(this).parent().find(".subnav-box").addClass("active");
+        }
+      });
+      $(".header.mobile .search-btn").click(function () {
+        if ($(".header.mobile .search").hasClass("active")) {
+          $(".header.mobile .search").removeClass("active");
+        } else {
+          $(".header.mobile .search").addClass("active");
+        }
+      });
+      // 手機導航結束
+      $(".footer .gotop").on("click", function () {
+        $("body, html").stop().animate(
+          {
+            scrollTop: 0,
+          },
+          300
+        );
+      });
+      $(".footer .wechat.mobile i").click(function () {
+        if ($(".footer .wechat.mobile").hasClass("active")) {
+          $(".footer .wechat.mobile").removeClass("active");
+        } else {
+          $(".footer .wechat.mobile").addClass("active");
+        }
+      });
+    </script>
+    <script
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCn8SrdUziMon3aF2ixmXQgpSTrWAtYqLg&callback=initMap"
+      defer
+    ></script>
+    <script>
+      // 全局变量
+      let map;
+      let markers = [];
+      let selectedMarker = null;
+      $(function () {
+        $(document).bind("click", function (e) {
+          var e = e || window.event; //浏览器兼容性
+          var elem = e.target || e.srcElement;
+          while (elem) {
+            //循环判断至跟节点，防止点击的是div子元素
+            if (
+              (elem.id &&
+                (elem.id == "countrySe" || elem.id == "countryName")) ||
+              elem.id == "regionSe" ||
+              elem.id == "regionName"
+            ) {
+              return;
+            }
+            elem = elem.parentNode;
+          }
+          $("#countrySe").css("display", "none"); //点击的不是div或其子元素
+          $("#regionSe").css("display", "none");
+          $(".search .other .store .xiajiantou").css({ transform: "" });
+        });
+
+        $("#sibbtn").click(function () {
+          $("#countryName").val("");
+          $("#regionName").val("");
+          $.ajax({
+            type: "GET",
+            url: "/index.php?g=portal&m=page&a=ajaxstroe",
+            data: { keyword: $("#storename").val() },
+            dataType: "json",
+            success: function (data) {
+              if (data.status == 1) {
+                let newMarker,
+                  points = [];
+                clearAllMarkers();
+                $(data.list).each(function (index, value) {
+                  let arr = value["mapzb"].split(",");
+                  markerData = {
+                    id: "marker" + value["term_id"],
+                    name: value["post_title"],
+                    position: {
+                      lat: parseFloat(arr[0]),
+                      lng: parseFloat(arr[1]),
+                    },
+                    description: value["address"],
+                    lxmobile: value["lxmobile"],
+                    yytimes: value["yytimes"],
+                    color: "red",
+                  };
+                  points.push({
+                    lat: parseFloat(arr[0]),
+                    lng: parseFloat(arr[1]),
+                  });
+                  addMarker(markerData);
+                });
+                // 使用示例
+                const mapCenter = getMapCenter(points);
+                // 在地图上设置中心
+                map.setCenter(mapCenter);
+                map.setZoom(12);
+              }
+            },
+          });
+        });
+      });
+      function changeCountry(this_) {
+        $(this_).prev("input").val($(this_).find("option:selected").text());
+        let codes = $(this_).val();
+        $("#countryCode").val(codes);
+        $("#countrySe").css({ display: "none" });
+        $(this_).parent().find(".xiajiantou").css({ transform: "" });
+        $("#regionName").val("");
+        $("#storename").val("");
+        $.ajax({
+          type: "GET",
+          url: "/index.php?g=portal&m=page&a=ajaxarea",
+          data: { prinid: codes },
+          dataType: "json",
+          success: function (data) {
+            if (data.status == 1) {
+              var html = "";
+              $(data.list).each(function (index, value) {
+                html +=
+                  '<option value="' +
+                  value["term_id"] +
+                  '">' +
+                  value["name"] +
+                  "</option>";
+              });
+              $("#regionSe").html(html);
+            } else {
+              $("#regionSe").html("");
+            }
+          },
+        });
+      }
+      function countryFocus(this_) {
+        $("#countrySe").css({ display: "" });
+        $("#regionSe").css({ display: "none" });
+        $(".search .other .store .xiajiantou").css({ transform: "" });
+        $(this_)
+          .parent()
+          .find(".xiajiantou")
+          .css({ transform: "rotate(180deg)" });
+      }
+      function changeRegion(this_) {
+        $(this_).prev("input").val($(this_).find("option:selected").text());
+        $("#regionSe").css({ display: "none" });
+        $(this_).parent().find(".xiajiantou").css({ transform: "" });
+        let codes = $(this_).val();
+        $("#storename").val("");
+        $.ajax({
+          type: "GET",
+          url: "/index.php?g=portal&m=page&a=ajaxstroe",
+          data: { prinid: codes },
+          dataType: "json",
+          success: function (data) {
+            if (data.status == 1) {
+              let newMarker,
+                points = [];
+              clearAllMarkers();
+              $(data.list).each(function (index, value) {
+                let arr = value["mapzb"].split(",");
+                markerData = {
+                  id: "marker" + value["term_id"],
+                  name: value["post_title"],
+                  position: {
+                    lat: parseFloat(arr[0]),
+                    lng: parseFloat(arr[1]),
+                  },
+                  description: value["address"],
+                  lxmobile: value["lxmobile"],
+                  yytimes: value["yytimes"],
+                  color: "red",
+                };
+                points.push({
+                  lat: parseFloat(arr[0]),
+                  lng: parseFloat(arr[1]),
+                });
+                addMarker(markerData);
+              });
+              // 使用示例
+              const mapCenter = getMapCenter(points);
+              // 在地图上设置中心
+              map.setCenter(mapCenter);
+              map.setZoom(12);
+            }
+          },
+        });
+      }
+
+      function regionFocus(this_) {
+        $("#countrySe").css({ display: "none" });
+        $("#regionSe").css({ display: "" });
+        $(".search .other .store .xiajiantou").css({ transform: "" });
+        $(this_)
+          .parent()
+          .find(".xiajiantou")
+          .css({ transform: "rotate(180deg)" });
+      }
+
+      // 多个坐标点获取地图中心点
+      function getMapCenter(points) {
+        if (points.length === 0) return null;
+        const bounds = new google.maps.LatLngBounds();
+        points.forEach((point) => {
+          bounds.extend(new google.maps.LatLng(point.lat, point.lng));
+        });
+        return bounds.getCenter();
+      }
+      // 清除所有标记点
+      function clearAllMarkers() {
+        if (markers.length === 0) {
+          return;
+        }
+        // 关闭所有信息窗口
+        markers.forEach((marker) => {
+          if (marker.infoWindow) {
+            marker.infoWindow.close();
+          }
+          marker.setMap(null); // 从地图中移除标记点
+        });
+        // 清空标记点数组
+        markers = [];
+        selectedMarker = null;
+      }
+
+      // 初始化地图
+      function initMap() {
+        // 创建地图实例
+        const initialLocation = {
+          lat: parseFloat("49.2618556"),
+          lng: parseFloat("-123.1415197"),
+        };
+        map = new google.maps.Map(document.getElementById("dituContent"), {
+          center: initialLocation,
+          zoom: 12,
+          mapTypeId: "roadmap",
+          styles: [
+            {
+              featureType: "administrative",
+              elementType: "labels.text.fill",
+              stylers: [{ color: "#444444" }],
+            },
+            {
+              featureType: "landscape",
+              elementType: "all",
+              stylers: [{ color: "#f2f2f2" }],
+            },
+            {
+              featureType: "poi",
+              elementType: "all",
+              stylers: [{ visibility: "off" }],
+            },
+            {
+              featureType: "road",
+              elementType: "all",
+              stylers: [{ saturation: -100 }, { lightness: 45 }],
+            },
+            {
+              featureType: "road.highway",
+              elementType: "all",
+              stylers: [{ visibility: "simplified" }],
+            },
+            {
+              featureType: "road.arterial",
+              elementType: "labels.icon",
+              stylers: [{ visibility: "off" }],
+            },
+            {
+              featureType: "transit",
+              elementType: "all",
+              stylers: [{ visibility: "off" }],
+            },
+            {
+              featureType: "water",
+              elementType: "all",
+              stylers: [{ color: "#46bcec" }, { visibility: "on" }],
+            },
+          ],
+        });
+        addMarker({
+          id: "marker001",
+          name: "DAJUE COLLECTION",
+          position: initialLocation,
+          description: "2699 Granville St., Vancouver, BC V6H 3H2",
+          lxmobile: "（672）-833-2899",
+          yytimes:
+            "Monday     11:30 a.m.–6:30 p.m.<br>Tuesday     11:30 a.m.–6:30 p.m.<br>Wednesday 11:30 a.m.–6:30 p.m.<br>Thursday 11:30 a.m.–6:30 p.m.<br>Friday 11:30 a.m.–6:30 p.m.<br>Saturday 11:30 a.m.–6:30 p.m.<br>Sunday 11:30 a.m.–6:30 p.m.",
+          color: "red",
+        });
+      }
+
+      // 添加标记点
+      function addMarker(markerData) {
+        // 创建信息窗口
+        const infoWindow = new google.maps.InfoWindow({
+          content: `
+                    <div class="p-2 max-w-xs">
+                        <h3 class="font-bold text-lg mb-1">${
+                          markerData.name
+                        }</h3>
+                        <p class="text-gray-600 text-sm mb-2">${
+                          markerData.description
+                        }</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs text-gray-500">
+                                <i class="fa fa-map-marker mr-1"></i>${markerData.position.lat.toFixed(
+                                  6
+                                )}, ${markerData.position.lng.toFixed(6)}
+                            </span>
+                        </div>
+                    </div>
+                `,
+        });
+        // 创建自定义图标
+        const markerIcon = {
+          path: google.maps.SymbolPath.CIRCLE,
+          fillColor: markerData.color,
+          fillOpacity: 1,
+          strokeColor: "#FFFFFF",
+          strokeWeight: 2,
+          scale: 8,
+        };
+        // 创建标记点
+        const marker = new google.maps.Marker({
+          position: markerData.position,
+          map: map,
+          title: markerData.name,
+          icon: markerIcon,
+          animation: google.maps.Animation.DROP,
+          id: markerData.id,
+        });
+
+        // 存储标记点数据
+        marker.data = markerData;
+        // 添加点击事件
+        marker.addListener("click", () => {
+          // 关闭所有信息窗口
+          markers.forEach((m) => {
+            if (m.infoWindow) m.infoWindow.close();
+          });
+          // 打开当前信息窗口
+          infoWindow.open(map, marker);
+          marker.infoWindow = infoWindow;
+          // 高亮选中的标记点
+          if (selectedMarker) {
+            selectedMarker.setIcon({
+              ...markerIcon,
+              scale: 8,
+            });
+          }
+          marker.setIcon({
+            ...markerIcon,
+            scale: 10,
+          });
+
+          selectedMarker = marker;
+          $("#boxmobile").html(markerData.lxmobile);
+          $("#boxaddress").html(markerData.description);
+          $("#boxyytimes").html(markerData.yytimes);
+        });
+        // 添加到标记点数组
+        markers.push(marker);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="renderer" content="webkit" />
+    <title>News</title>
+    <link rel="icon" href="../images/icon-logo05.png" type="image/png" />
+    <meta name="keywords" content="" />
+    <meta name="description" content="" />
+    <meta name="author" content="maigex" />
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="stylesheet" type="text/css" href="../css/common.css" />
+    <link rel="stylesheet" type="text/css" href="../css/fonts.css" />
+    <link rel="stylesheet" type="text/css" href="../css/list_news.css" />
+    <script type="module" src="../js/my-header.js"></script>
+  </head>
+
+  <body class="mod_html5cut">
+    <my-header></my-header>
+
+    <div
+      class="top_banner pc"
+      style="background-image: url(../images/news/news_banner.jpg)"
+    >
+      <!-- <p class="en">CONTACT US</p>
+		<p class="cn">聯 / 繫 / 我 / 們</p> -->
+    </div>
+    <div
+      class="top_banner mobile"
+      style="background-image: url(../images/news/news_banner_mobile.jpg)"
+    >
+      <!-- <p class="en">CONTACT US</p>
+		<p class="cn">聯 / 繫 / 我 / 們</p> -->
+    </div>
+
+    <div class="news">
+      <div class="container clearfix">
+        <ul class="news-box">
+          <li>
+            <img
+              class="cover"
+              src="../images/news/article2.jpg"
+              alt="A Father's Day Tribute: A Tea Set that Honors Quiet Strength"
+            />
+            <div class="info">
+              <p class="tit">
+                A Father's Day Tribute: A Tea Set that Honors Quiet Strength
+              </p>
+              <p class="cont">
+                As Father's Day approaches, we invite you to rediscover the
+                beauty of simplicity, tradition, and pre...
+              </p>
+              <div class="more">
+                <a href="./news1.html">
+                  <p>READ MORE</p>
+                  <i class="iconfont icon-youjiantou"></i>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <img
+              class="cover"
+              src="../images/news/article1.jpg"
+              alt="Meet Sugar &amp; Dan: Handmade Art with Heart at DAJUE Culture"
+            />
+            <div class="info">
+              <p class="tit">
+                Meet Sugar &amp; Dan: Handmade Art with Heart at DAJUE Culture
+              </p>
+              <p class="cont">
+                At DAJUE Culture, we're excited to introduce Sugar & Dan, the
+                artist behind Bonk Studio—a playful wo...
+              </p>
+              <div class="more">
+                <a href="./news2.html">
+                  <p>READ MORE</p>
+                  <i class="iconfont icon-youjiantou"></i>
+                </a>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <ul class="news-list"></ul>
+
+        <div class="pagination">
+          <ul></ul>
+        </div>
+
+        <!-- <div class="pagination">
+				<img class="icon-zuojiantou" src="/themes/default_en-us/Public/assets/images/icon-zuojiantou2.png" alt="">
+				<p>●&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;&nbsp;●&nbsp;&nbsp;&nbsp;••••••</p>
+				<p></p>
+				<div class="pages">
+					<span>01</span>
+					<span>/06</span>
+				</div>
+				<img class="icon-youjiantou" src="/themes/default_en-us/Public/assets/images/icon-youjiantou2.png" alt="">
+			</div> -->
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="container">
+        <p class="copyright">©COPYRIGHT 2012-2025 ALL RIGHTS RESERVED</p>
+        <img class="gotop" src="../images/gotop.png" alt="" />
+        <div class="nav">
+          <ul>
+            <li>
+              <a href="https://dajuecollection.ca/" target="_blank"> Shop </a>
+            </li>
+            <li>
+              <a href="./offline.html"> In-Store Experience </a>
+            </li>
+            <li>
+              <a href="./contact-us.html"> Contact Us </a>
+            </li>
+          </ul>
+
+          <div class="wechat">
+            <i class="iconfont icon-weixin"></i>
+            <img class="qrcode" src="../images/qrcode.png" alt="" />
+          </div>
+        </div>
+
+        <div class="wechat mobile">
+          <i class="iconfont icon-weixin"></i>
+          <img class="qrcode" src="../images/qrcode.png" alt="" />
+        </div>
+      </div>
+    </div>
+    <script src="../js/jquery.js"></script>
+    <script src="../js/layer/layer.js?v=22.1.1" type="text/javascript"></script>
+    <script>
+      $(".header .nav-btn").click(function () {
+        if ($(".header .header-r").hasClass("active")) {
+          $(".header .header-r").removeClass("active");
+        } else {
+          $(".header .header-r").addClass("active");
+        }
+      });
+
+      $(".header .area-btn").click(function () {
+        if ($(".header .header-r").hasClass("active")) {
+          $(".header .header-r").removeClass("active");
+        } else {
+          $(".header .header-r").addClass("active");
+        }
+      });
+
+      // 手機導航開始
+      $(".header.mobile .area-btn").click(function () {
+        if ($(".header.mobile .header-l").hasClass("active")) {
+          $(".header.mobile .header-l").removeClass("active");
+        } else {
+          $(".header.mobile .header-l").addClass("active");
+        }
+      });
+      $(".header.mobile .nav>li>p").click(function () {
+        if ($(this).parent().find(".subnav-box").hasClass("active")) {
+          $(this).parent().find(".subnav-box").removeClass("active");
+        } else {
+          $(".header.mobile .nav>li .subnav-box").removeClass("active");
+          $(this).parent().find(".subnav-box").addClass("active");
+        }
+      });
+      $(".header.mobile .search-btn").click(function () {
+        if ($(".header.mobile .search").hasClass("active")) {
+          $(".header.mobile .search").removeClass("active");
+        } else {
+          $(".header.mobile .search").addClass("active");
+        }
+      });
+      // 手機導航結束
+      $(".footer .gotop").on("click", function () {
+        $("body, html").stop().animate(
+          {
+            scrollTop: 0,
+          },
+          300
+        );
+      });
+      $(".footer .wechat.mobile i").click(function () {
+        if ($(".footer .wechat.mobile").hasClass("active")) {
+          $(".footer .wechat.mobile").removeClass("active");
+        } else {
+          $(".footer .wechat.mobile").addClass("active");
+        }
+      });
+    </script>
+  </body>
+</html>

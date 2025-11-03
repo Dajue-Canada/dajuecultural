@@ -1,0 +1,125 @@
+.top_banner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 495px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: #fff;
+    margin-top: -110px;
+}
+
+.top_banner.mobile {
+    display: none;
+}
+
+.top_banner .en {
+    font-size: 52px;
+    font-weight: 700;
+    letter-spacing: 10px;
+}
+
+.top_banner .cn {
+    font-size: 22px;
+    word-spacing: 20px;
+    margin-top: 16px;
+}
+
+.news {
+    background-color: #f2edea;
+    padding: 155px 0 107px;
+}
+
+.news .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.news .title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #c7161e;
+}
+
+.news .cont {
+    margin-top: 33px;
+}
+
+.news .cont img {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+@media screen and (min-width:320px) {
+    .top_banner.pc {
+        display: none;
+    }
+
+    .top_banner.mobile {
+        display: block;
+    }
+
+    .top_banner {
+        height: 361px;
+        margin-top: -50px;
+    }
+
+    .news {
+        padding: 60px 0;
+    }
+
+    .news .title {
+        font-size: 28px;
+    }
+}
+
+@media screen and (min-width:375px) {}
+
+@media screen and (min-width: 768px) {
+    .top_banner.mobile {
+        display: none;
+    }
+
+    .top_banner.pc {
+        display: block;
+    }
+
+    .top_banner {
+        height: 361px;
+        margin-top: -50px;
+    }
+}
+
+@media screen and (min-width: 992px) {}
+
+@media screen and (min-width: 1024px) {
+    .top_banner {
+        height: 495px;
+        margin-top: -110px;
+    }
+
+    .news .title {
+        font-size: 36px;
+    }
+}
+
+@media screen and (min-width: 1280px) {}
+
+@media screen and (min-width: 1440px) {
+    .news {
+        padding: 155px 0 107px;
+    }
+
+    .news .title {
+        font-size: 48px;
+    }
+}
+
+@media screen and (min-width: 1680px) {}
+
+@media screen and (min-width: 1920px) {}
